@@ -1,12 +1,12 @@
 window.APP_CONFIG = {
   firebase: {
-    apiKey: "AIzaSyBtpyNRJS1-QlVZA_MLJNp4UynmeSDRxRE",
-    authDomain: "my-little-reader-content.firebaseapp.com",
-    projectId: "my-little-reader-content",
-    storageBucket: "my-little-reader-content.firebasestorage.app",
-    messagingSenderId: "143256271352",
-    appId: "1:143256271352:web:e2dcdc7778fa12e5093e0d",
-    measurementId: "G-SMRD3682F0"
+  apiKey: "AIzaSyD9RmrAT84_ZOita8g_NN75GoJihTEjC4g",
+  authDomain: "alphabet-level-content.firebaseapp.com",
+  projectId: "alphabet-level-content",
+  storageBucket: "alphabet-level-content.firebasestorage.app",
+  messagingSenderId: "1031490941730",
+  appId: "1:1031490941730:web:3feaeefa0c3648f4cb6b7b",
+  measurementId: "G-6FMSN7XPH0"
   },
   cloudinary: {
     cloudName: "y1r06rum",
